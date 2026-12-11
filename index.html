@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Gabriel dos Anjos Souza">
+    <meta name="description"
+        content="Página da Trattoria Nonna Rosa, desenvolvida no curso de LIMA do SENAI.">
+    <meta name="keywords" content="HTML, CSS, Pizzaria, Trattoria, Culinária Italiana">
+    <title>Nonna Rosa | Trattoria Italiana</title>
+    <link rel="stylesheet" href="./src/style/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ----------------- Cabeçalho ----------------- -->
+    <header>
+        <!-- Grupo 1: Logo -->
+        <a href="#" class="logo">Nonna Rosa</a>
+
+        <!-- Grupo 2: Navegação -->
+        <nav>
+            <ul class="menu">
+                <li><a href="#sobre" class="active">Sobre</a></li>
+                <li><a href="#especialidades">Pratos</a></li>
+                <li><a href="#cardapio">Cardápio</a></li>
+                <li><a href="#depoimentos">Depoimentos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+
+        <!-- Grupo 3: Ações -->
+        <nav class="header-actions">
+            <a href="#reserva" class="btnPrimary">Reservar mesa</a>
+            <a href="#login" class="btnUser" aria-label="Perfil do usuário">
+                <img src="./src/assets/images/Icon.svg" alt="Ícone de usuário">
+            </a>
+        </nav>
+    </header>
+
+    <!-- ----------------- Hero / Main ----------------- -->
+    <main>
+        <div class="hero-content">
+            <span class="badge-pill">
+                <span class="dot"></span> MASSA ARTESANAL & FORNO A LENHA
+            </span>
+
+            <h1>A verdadeira tradição italiana no coração da cidade</h1>
+
+            <p>Massas feitas à mão diariamente, molhos apurados lentamente e pizzas de fermentação natural assadas em
+                forno a lenha napolitano.</p>
+
+            <nav class="hero-buttons">
+                <a href="#cardapio" class="btnPrimary">Ver cardápio</a>
+                <a href="#reserva" class="btnSegundary">Reservar mesa</a>
+            </nav>
+
+            <div class="hero-metrics">
+                <div class="metric-item">
+                    <strong>48h</strong>
+                    <span>Fermentação Natural</span>
+                </div>
+                <div class="metric-item">
+                    <strong>100%</strong>
+                    <span>Grano Duro Italiano</span>
+                </div>
+                <div class="metric-item">
+                    <strong>D.O.P.</strong>
+                    <span>San Marzano Autêntico</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80"
+                alt="Pizza Margherita artesanal saindo do forno a lenha">
+            <div class="floating-badge">
+                <div class="badge-left">
+                    <span class="icon-fire">🔥</span>
+                    <div>
+                        <strong>Forno a Lenha Napolitano</strong>
+                        <span>Temperatura constante a 450°C</span>
+                    </div>
+                </div>
+                <span class="tag-artigianale">ARTIGIANALE</span>
+            </div>
+        </div>
+    </main>
+
+    <!-- ----------------- SECTION SOBRE ----------------- -->
+    <section id="sobre" class="section-about">
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1542834369-f10ebf06d3e0?auto=format&fit=crop&w=800&q=80"
+                alt="Pizzaiolo abrindo massa na bancada de madeira">
+            <div class="about-floating-card">
+                <strong>📖 Herança Imutável</strong>
+                <p>Caderno de receitas original mantido em segredo desde a Calábria e Nápoles.</p>
+            </div>
+        </div>
+
+        <div class="about-content">
+            <div class="about-tags">
+                <span class="tag-olive">MASSA ARTESANAL</span>
+                <span class="tag-text">Tradição Familiar desde 1968</span>
+            </div>
+
+            <h2>Uma história de amor pela culinária de Nápoles</h2>
+
+            <p>Nascida nas ruas ensolaradas de Nápoles, a receita da nossa Nonna cruzou o oceano mantendo rigorosamente
+                seus princípios: paciência, ingredientes autênticos e o toque insubstituível das mãos na farinha. Aqui o
+                tempo é nosso maior aliado.</p>
+
+            <p>Utilizamos processo de maturação a frio por 48 horas ininterruptas, tomates San Marzano colhidos na
+                região vulcânica do Vesúvio com certificação D.O.P. e autêntica mozzarella fresca produzida
+                semanalmente.</p>
+
+            <div class="about-cards-container">
+                <div class="about-mini-card">
+                    <span class="mini-icon">🌾</span>
+                    <h3>Farinha Orgânica</h3>
+                    <p>Importada de moinhos centenários italianos Tipo 00.</p>
+                </div>
+
+                <div class="about-mini-card">
+                    <span class="mini-icon">⏱️</span>
+                    <h3>Fermentação 48h</h3>
+                    <p>Leveza extrema e digestão suave inigualável.</p>
+                </div>
+
+                <div class="about-mini-card">
+                    <span class="mini-icon">🫒</span>
+                    <h3>Azeite Toscano</h3>
+                    <p>Extravirgem prensado a frio com acidez inferior a 0.2%.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ----------------- SECTION ESPECIALIDADES ----------------- -->
+    <section id="especialidades" class="section-specialties">
+        <div class="specialties-header">
+            <div>
+                <span class="subtitle-olive">SELEÇÃO ESPECIAL</span>
+                <h2>Nossas Especialidades</h2>
+                <p>Receitas clássicas preparadas com os mais nobres ingredientes e absoluto rigor técnico.</p>
+            </div>
+            <a href="#cardapio" class="link-red">Ver cardápio completo →</a>
+        </div>
+
+        <div class="specialties-container-cards">
+            <div class="card-dish">
+                <div class="dish-img-wrapper">
+                    <span class="dish-tag tag-olive-dark">Clássica D.O.P.</span>
+                    <img src="https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?auto=format&fit=crop&w=600&q=80"
+                        alt="Margherita Verace">
+                </div>
+                <div class="dish-info">
+                    <h3>Margherita Verace</h3>
+                    <p>Molho San Marzano D.O.P., mozzarella de búfala, manjericão fresco e azeite extravirgem.</p>
+                    <div class="dish-footer">
+                        <span class="price">R$ 72,00</span>
+                        <a href="#" class="btnSmall">Ver mais</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-dish">
+                <div class="dish-img-wrapper">
+                    <span class="dish-tag tag-olive-dark">Favorito</span>
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=600&q=80"
+                        alt="Quatro Queijos">
+                </div>
+                <div class="dish-info">
+                    <h3>Quatro Queijos</h3>
+                    <p>Mozzarella fior di latte, gorgonzola dolce, provola defumada e parmigiano reggiano 24 meses...</p>
+                    <div class="dish-footer">
+                        <span class="price">R$ 78,00</span>
+                        <a href="#" class="btnSmall">Ver mais</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-dish">
+                <div class="dish-img-wrapper">
+                    <span class="dish-tag tag-olive-dark">Autoral</span>
+                    <img src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?auto=format&fit=crop&w=600&q=80"
+                        alt="Prosciutto e Rúcula">
+                </div>
+                <div class="dish-info">
+                    <h3>Prosciutto e Rúcula</h3>
+                    <p>Presunto de Parma cura 18 meses, rúcula silvestre fresca, raspas de limão siciliano e grana padano.</p>
+                    <div class="dish-footer">
+                        <span class="price">R$ 84,00</span>
+                        <a href="#" class="btnSmall">Ver mais</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-dish">
+                <div class="dish-img-wrapper">
+                    <span class="dish-tag tag-red">Dolce</span>
+                    <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=600&q=80"
+                        alt="Tiramisù Tradizionale">
+                </div>
+                <div class="dish-info">
+                    <h3>Tiramisù Tradizionale</h3>
+                    <p>Savoiardi artesanais embebidos em espresso italiano, creme aveludado de mascarpone e...</p>
+                    <div class="dish-footer">
+                        <span class="price">R$ 36,00</span>
+                        <a href="#" class="btnSmall">Ver mais</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ----------------- SECTION CARDÁPIO ----------------- -->
+    <section id="cardapio" class="section-menu">
+        <div class="menu-header">
+            <span class="subtitle-olive">MENU COMPLETO</span>
+            <h2>Cardápio da Trattoria</h2>
+            <p>Escolha uma categoria e descubra a poesia dos sabores tradicionais italianos.</p>
+
+            <div class="menu-tabs">
+                <button class="tab-btn active">Pizzas</button>
+                <button class="tab-btn">Massas</button>
+                <button class="tab-btn">Sobremesas</button>
+                <button class="tab-btn">Bebidas & Vinhos</button>
+            </div>
+        </div>
+
+        <div class="menu-board">
+            <div class="menu-columns">
+                <!-- Coluna Esquerda -->
+                <div class="menu-col">
+                    <div class="menu-item">
+                        <div class="menu-item-top">
+                            <h3>Tagliolini al Tartufo</h3>
+                            <span class="price">R$ 89,00</span>
+                        </div>
+                        <p>Massa fresca em fios finos salteada na manteiga da Normandia com lascas de trufas negras de Norcia.</p>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-top">
+                            <h3>Gnocchi alla Sorrentina</h3>
+                            <span class="price">R$ 68,00</span>
+                        </div>
+                        <p>Nhoque artesanal de batata asterix gratinado em panela de barro com San Marzano e mozzarella fresca.</p>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-top">
+                            <h3>Lasagna della Nonna</h3>
+                            <span class="price">R$ 74,00</span>
+                        </div>
+                        <p>Lâminas finas de massa verde, ragù bolonhês apurado por 6 horas e bechamel aveludado.</p>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-top">
+                            <h3>Risotto ai Funghi Porcini</h3>
+                            <span class="price">R$ 82,00</span>
+                        </div>
+                        <p>Arroz carnaroli com cogumelos porcini frescos, manteiga de pasto e parmesão 24 meses.</p>
+                    </div>
+                </div>
+
+                <!-- Coluna Direita -->
+                <div class="menu-col">
+                    <div class="menu-item">
+                        <div class="menu-item-top">
+                            <h3>Cannoli Siciliani</h3>
+                            <span class="price">R$ 28,00</span>
+                        </div>
+                        <p>Massa crocante frita recheada na hora com creme de ricota doce, pistache de Bronte e gotas de chocolate.</p>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-top">
+                            <h3>Panna Cotta ai Frutti di Bosco</h3>
+                            <span class="price">R$ 32,00</span>
+                        </div>
+                        <p>Creme de leite fresco com favas de baunilha de Madagascar e redução ácida de frutas vermelhas.</p>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-top">
+                            <h3>Chianti Classico DOCG (Garrafa)</h3>
+                            <span class="price">R$ 160,00</span>
+                        </div>
+                        <p>Vinho tinto seco toscano com notas marcadas de cerejas silvestres, violetas e carvalho refinado.</p>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-top">
+                            <h3>Limoncello Artesanal da Casa</h3>
+                            <span class="price">R$ 24,00</span>
+                        </div>
+                        <p>Digestivo típico servido glacial, macerado por 40 dias com raspas de limão siciliano orgânico.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-board-footer">
+                <span>* Opções vegetarianas e sem glúten disponíveis sob consulta com nossos atendentes.</span>
+                <a href="#" class="link-red">Baixar Cardápio em PDF ↓</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ----------------- SECTION DEPOIMENTOS ----------------- -->
+    <section id="depoimentos" class="section-avaliation">
+        <div class="avaliation-content">
+            <span class="subtitle-olive">CRÍTICAS & AFETO</span>
+            <h2>O que dizem nossos clientes</h2>
+            <p>Momentos celebrados à mesa com sorrisos e taças cheias.</p>
+        </div>
+
+        <div class="avaliation-container">
+            <div class="avaliation-card">
+                <div class="stars">★★★★★</div>
+                <p>"A melhor massa fresca de São Paulo, sem dúvida alguma. O Tagliolini com trufas me transportou direto para nossa viagem à Úmbria. Atendimento impecável e acolhedor."</p>
+                <div class="avaliation-user">
+                    <div class="avatar-initials">MB</div>
+                    <div class="user-info">
+                        <h3>Marina Bittencourt</h3>
+                        <span>Guia Gastronômico • Outubro 2024</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="avaliation-card">
+                <div class="stars">★★★★★</div>
+                <p>"A crosta da Margherita é leve, aerada e com aquele sabor defumado perfeito do forno a lenha napolitano. Você come e não sente peso algum. E fechem sempre com o Tiramisù!"</p>
+                <div class="avaliation-user">
+                    <div class="avatar-initials">RS</div>
+                    <div class="user-info">
+                        <h3>Rodrigo Silveira</h3>
+                        <span>Cliente Habitual • Janeiro 2025</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="avaliation-card">
+                <div class="stars">★★★★★</div>
+                <p>"Ambiente íntimo com iluminação baixa, trilha de jazz e música italiana clássica. Comemorei meu aniversário de casamento aqui e foi absolutamente inesquecível."</p>
+                <div class="avaliation-user">
+                    <div class="avatar-initials">CP</div>
+                    <div class="user-info">
+                        <h3>Camila Prado</h3>
+                        <span>São Paulo • Dezembro 2024</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ----------------- SECTION LOCALIZAÇÃO & CONTATO ----------------- -->
+    <section id="contato" class="section-location">
+        <div class="location-left">
+            <span class="subtitle-olive">NOSSO ENDEREÇO</span>
+            <h2>Vila Madalena, São Paulo</h2>
+
+            <div class="map-card">
+                <iframe
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=-46.7020%2C-23.5620%2C-46.6820%2C-23.5480&layer=mapnik"
+                    title="Mapa Vila Madalena"></iframe>
+                <div class="map-overlay-bar">
+                    <div>
+                        <strong>📍 Rua das Nuvens Prateadas, nº 404</strong>
+                        <span>Bairro do Vento Velho</span>
+                    </div>
+                    <a href="#" class="btnSmall">Como chegar</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="location-right">
+            <div class="info-box">
+                <h3>🕒 Horários de Funcionamento</h3>
+                <ul class="hours-list">
+                    <li><span>Terça a Sexta-feira</span> <strong>12h às 15h • 19h às 23h</strong></li>
+                    <li><span>Sábado</span> <strong>12h às 16h • 19h às 23h30</strong></li>
+                    <li><span>Domingo</span> <strong>12h às 17h (Almoço contínuo)</strong></li>
+                    <li class="closed"><span>Segunda-feira</span> <span>Fechado para descanso da equipe</span></li>
+                </ul>
+            </div>
+
+            <div class="info-box">
+                <h3>📇 Canais de Atendimento</h3>
+                <div class="channels-grid">
+                    <div class="channel-item">
+                        <span class="channel-icon">📞</span>
+                        <div>
+                            <span>Telefone Fixo</span>
+                            <strong>(11) 3456-7890</strong>
+                        </div>
+                    </div>
+                    <div class="channel-item">
+                        <span class="channel-icon">💬</span>
+                        <div>
+                            <span>WhatsApp Reservas</span>
+                            <strong>(11) 98765-4321</strong>
+                        </div>
+                    </div>
+                    <div class="channel-item">
+                        <span class="channel-icon">📷</span>
+                        <div>
+                            <span>Instagram Oficial</span>
+                            <strong>@nonna_restaurante</strong>
+                        </div>
+                    </div>
+                    <div class="channel-item">
+                        <span class="channel-icon">✉️</span>
+                        <div>
+                            <span>Eventos Privados</span>
+                            <strong>nonnarest@gmail.com</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ----------------- BANNER CTA RESERVA ----------------- -->
+    <section id="reserva" class="section-cta">
+        <div class="cta-banner">
+            <div class="cta-text">
+                <span class="badge-pill">🪑 MESAS LIMITADAS POR TURNO</span>
+                <h2>Viva uma autêntica experiência italiana</h2>
+                <p>Reserve sua mesa com antecedência e celebre momentos inesquecíveis com quem você mais ama.</p>
+            </div>
+            <div class="cta-buttons">
+                <a href="#" class="btnPrimary">Reservar mesa</a>
+                <a href="tel:1130428899" class="btnWhite">Ligar para trattoria</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ----------------- FOOTER ----------------- -->
+    <footer>
+        <div class="footer-brand">
+            <h2>Nonna Rosa</h2>
+            <p>Culinária clássica italiana feita à mão com ingredientes frescos e tradição secular no coração da cidade.</p>
+        </div>
+
+        <div class="footer-navigation">
+            <h2>Links Rápidos</h2>
+            <nav>
+                <ul class="footer-navigation-itens">
+                    <li><a href="#sobre">Sobre a Trattoria</a></li>
+                    <li><a href="#especialidades">Especialidades</a></li>
+                    <li><a href="#cardapio">Cardápio Completo</a></li>
+                    <li><a href="#reserva">Reserva de Mesas</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="footer-navigation">
+            <h2>Funcionamento</h2>
+            <ul class="footer-navigation-itens">
+                <li>Terça a Sexta: 12h às 15h | 19h às 23h</li>
+                <li>Sábado: 12h às 16h | 19h às 23h30</li>
+                <li>Domingo: 12h às 17h</li>
+                <li class="text-olive">Segunda-feira: Fechado para descanso</li>
+            </ul>
+        </div>
+
+        <div class="footer-navigation">
+            <h2>Redes & Contato</h2>
+            <ul class="footer-navigation-itens">
+                <li><a href="tel:1130428899">📞 (11) 3042-8899</a></li>
+                <li><a href="#">💬 (11) 98877-6655</a></li>
+                <li><a href="#">📷 @nonnarosa.trattoria</a></li>
+            </ul>
+        </div>
+    </footer>
+
+</body>
+
+</html>
